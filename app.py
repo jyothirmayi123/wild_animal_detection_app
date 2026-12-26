@@ -4,7 +4,7 @@ from PIL import Image
 from ultralytics import YOLO
 
 TOKEN = os.getenv("DEVICE_TOKEN", "farm-demo-token")
-model = YOLO(os.getenv("MODEL_PATH", "yolov8m.pt"))
+model = YOLO(os.getenv("MODEL_PATH", "yolov8n.pt"))
 app = Flask(__name__, static_folder="static")
 app.config["MAX_CONTENT_LENGTH"] = 8 * 1024 * 1024
 lock = threading.Lock()
