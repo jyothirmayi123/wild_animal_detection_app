@@ -1,5 +1,10 @@
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 flask>=3.0
 pillow>=10
 streamlit>=1.39
 ultralytics>=8.3
 gunicorn
+torch
+torchvision
