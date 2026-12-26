@@ -1,0 +1,4 @@
+flask>=3.0
+pillow>=10
+streamlit>=1.39
+ultralytics>=8.3
